@@ -1,0 +1,10 @@
+name: HyperEkonomia
+version: '${version}'
+
+main: pl.przecinek.hyperEkonomia.HyperEkonomia
+api-version: '1.20'
+depend: [Vault]
+commands:
+  hyperekonomia:
+    description: Glowna komenda pluginu HyperEkonomia
+    aliases: [he]

@@ -1,0 +1,14 @@
+bossbar:
+  enabled: true
+  title: "&aZarobki: &2{MONEY}$/s"
+  color: GREEN
+  style: SOLID
+  duration: 40
+
+blocks:
+  DIAMOND_BLOCK:
+    base: 0.30
+    fortune:
+      1: 0.35
+      2: 0.40
+      3: 0.50
